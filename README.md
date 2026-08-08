@@ -18,10 +18,6 @@ sync glue in between. Everything self-hosted on a Raspberry Pi.
 Earlier: [an ontology-based expert system](https://github.com/OliverKrr/ES-Robot-Component-Design)
 for designing humanoid robot components (KIT, Java/OWL).
 
-### Toolbox
-
-TypeScript · Python · Java · C++ · Monkey C · SQLite · Docker · Ansible · MCP
-
 ### Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/oliver-karrenbauer/)
